@@ -1,0 +1,276 @@
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode',  Verdana, sans-serif;
+ }
+ 
+ body {
+     background-color: #F2F2F2;
+ }
+ 
+ header {
+     width: 100%;
+     background-color: #2B4059;
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     padding: 20px 40px;
+     position: sticky;
+     top: 0;
+     left: 0;
+ }
+ 
+ header>h1 {
+     font-size: 1.1rem;
+     color: #DDE4EF;
+ }
+ 
+ button{
+ 	cursor:pointer;
+ }
+ header button {
+     background-color: transparent;
+     border: none;
+     color: #DDE4EF;
+     font-size: 20px;
+     cursor: pointer;
+ }
+ .input-wrapper {
+     margin-top: 50px;
+ }
+ .headerContent {
+     display: flex;
+     gap: 25px;
+ }
+ 
+ header button:hover {
+     color: aqua;
+     transition: 0.9s;
+ }
+ 
+ 
+ main {  
+     box-sizing: border-box;
+     padding: 1px;
+     margin-top: 50px;
+ }
+ 
+ #export-container {
+     color: aliceblue;
+     display: none;
+     align-items: center;
+     justify-content: center;
+     flex-direction: column;
+     gap: 2rem;
+ }
+ 
+ #import-container {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     gap: 2rem;
+ }
+ 
+ 
+ #importbox {
+     border: 2px dotted black;
+     padding: 6em 5em;
+     border-radius: 15px;
+ }
+ 
+ textarea {
+     min-height: 500px;
+     min-width: 800px;
+     max-width: 1100px;
+     max-height: 650px;
+     border-radius: 15px;
+     padding: 15px;
+     border: 3px solid #2B4059;
+     font-size: 1.5rem;
+ 
+ }
+ 
+ #submit-btn {
+     padding: 10px;
+     font-size: 1.4rem;
+     border-radius: 10px;
+     font-weight: 600;
+     background-color: #2B4059;
+     color: aliceblue;
+     border: 1px solid aliceblue;
+     cursor: pointer;
+ }
+ #submit-btn:hover{
+
+    background-color: #45a049;  
+
+ }
+ #csv-file {
+     font-size: 20px;
+     display: none;
+ }
+ 
+ #chooseFile {
+     font-size: 20px;
+     padding: 1em;
+     border-radius: 15px;
+     background-color: rgb(209, 241, 241);
+     border: none;
+ }
+ 
+ #import-btn {
+     font-size: 20px;
+     padding: 1em;
+     border-radius: 15px;
+     background-color: rgb(209, 241, 241);
+     border: none;
+ 
+ }
+ 
+ #show-csv-data {
+     display: none;
+     align-items: center;
+     justify-content: center;
+     padding: 10px;
+ }
+ 
+ 
+  thead > tr > td{
+     color: #F2F2F2;
+     border: 1px solid #DDE4EF;
+     font-weight: 600;
+ 
+  }
+  thead{
+     color: #F2F2F2;
+     background-color: #2B4059;
+     border: 2px solid #2B4059;
+ }
+ 
+ td{
+    border: 2px solid #2B4059;
+    color: #2B4059;
+    padding: 20px; 
+    font-size: 1.2rem;
+ }
+ 
+ #dataTable{
+     margin: 7rem;
+ }
+ table{
+     border-collapse: collapse;
+ }
+ 
+ #closeData{
+     color: #F2F2F2;
+     background-color: red;
+     border: 2px solid red;
+     border-radius: 12px;
+     font-size: 1rem;
+     padding: 5px 10px;
+     position: fixed;
+     top: 100px;
+     right: 20px;
+     z-index: 1;
+ }
+ 
+ #uploaded-files-container {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+#uploaded-files-container h3 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#uploaded-files-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
+    gap: 20px;
+    padding: 0;
+}
+
+.file-box {
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.file-name {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.download-button {
+    font-size: 14px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+    font-weight: 600;
+    background-color: #2B4059;
+    color: aliceblue;
+    border: 1px solid aliceblue;
+
+}
+
+.download-button:hover {
+    background-color: #45a049;  
+}
+
+.popup {
+  display: none; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.popup-content {
+  background: white;
+  padding: 20px;
+  width: 300px;
+  margin: 0px auto;
+  text-align: center;
+  border-radius: 8px;
+}
+
+#popup-close-btn{
+	margin-top:5%;
+	margin-left:40%;
+	padding:0.5rem;
+    font-weight: 600;
+    background-color: #2B4059;
+    color: aliceblue;
+    border: 1px solid aliceblue;	
+}
+.active {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+#logo{
+	cursor:pointer;
+}
+
+
+ 

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BizHub</title>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@2.4.0/dist/purify.min.js"></script>
+    <link rel="stylesheet" href="./css/styles.css" />
+    
+</head>
+
+<body>
+    <header>
+        <h1 id="logo">BizHub</h1>
+        <div class="headerContent">
+            <button id="import" class="active">Import</button>
+            <button id="export">Export</button>
+
+        </div>
+    </header>
+    <div id="popup" class="popup">
+	  <div class="popup-content">
+	    <p id="popup-msg"></p>
+	    <button id="popup-close-btn">Okay</button>
+	  </div>
+	</div>
+    <main>
+        <div id="import-container">
+            <div class="input-wrapper" id="importbox">
+                <input type="file" name="csv-file" id="csv-file" placeholder="Upload your csv file..." accept=".csv">
+                <button id="chooseFile">Choose file</button>
+                <button id="import-btn">Import</button>
+            </div>
+            <div class="show-container" id="show-csv-data">
+                <table id="dataTable">
+                    <thead>
+
+                    </thead>
+                    <tbody>
+                        
+                    </tbody>
+                </table>
+                <button id="closeData">Clear Data</button>
+            </div>
+        </div>
+        <div id="export-container">
+            <textarea name="textInput" id="inputText" cols="100" rows="30"
+                placeholder="Enter Your Data Text Comma Seperated"></textarea>
+            <button id="submit-btn">Export Text to CSV </button>
+        </div>
+        <div id="uploaded-files-container">
+		    <h3>Uploaded Files</h3>
+		    <div id="uploaded-files-list" class="file-grid"></div>  
+		</div>
+    </main>
+    <footer></footer>
+    <script src="./script/script.js"></script>
+</body>
+
+</html>
